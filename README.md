@@ -10,11 +10,12 @@
   </a>
 </p>
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/janusinss/forensic-dgp"><img src="./assets/project-1.svg" width="49.3%" alt="forensic-dgp" /></a>
-  <a href="https://github.com/janusinss/skills-v2"><img src="./assets/project-2.svg" width="49.3%" alt="skill v2" /></a>
+  <a href="https://github.com/janusinss"><img src="./assets/project-2.svg" width="49.3%" alt="skill v2" /></a>
   <br />
   <a href="https://github.com/janusinss/Motion-DESIGNER"><img src="./assets/project-3.svg" width="49.3%" alt="Motion-DESIGNER" /></a>
+  <a href="https://github.com/janusinss/Themes-for-Agy"><img src="./assets/project-4.svg" width="49.3%" alt="Themes-for-Agy" /></a>
 </p>
 
 <p align="center">
@@ -22,7 +23,7 @@
 </p>
 
 <p align="center">
-  <a href="https://janusfolio.pages.dev/"><img src="./assets/link-1.svg" alt="janusfolio.pages.dev" /></a>
+  <a href="https://dominicfolio.pages.dev/"><img src="./assets/link-1.svg" alt="dominicfolio.pages.dev" /></a>
   <a href="https://mihatechnologies.com/"><img src="./assets/link-2.svg" alt="mihatechnologies.com" /></a>
   <a href="https://github.com/janusinss"><img src="./assets/link-3.svg" alt="github.com/janusinss" /></a>
 </p>
